@@ -1,0 +1,32 @@
+# Virtual environment
+.venv/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.pickle
+*.pkl
+data/
+output/
+models/
+temp/
+cache/
+__results__/
+
+# IDE / System
+.vscode/
+.DS_Store
+Thumbs.db
